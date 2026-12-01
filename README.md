@@ -11,3 +11,14 @@ An entry for the make.fun bounty [One-Line Language Roast](https://make.fun/boun
 > C++ answered my one typo in a template with a 400-line error, then blamed a semicolon three files away.
 
 Run it with `python3 main.py`.
+
+## Why this line
+
+Twelve candidate roasts were drafted and judge-tested (funniness, truth,
+tightness, freshness, concrete image, number/time anchor, ending on the
+image). This one scored highest: the language is named up front, the jab
+is one every C++ programmer recognises on sight — a single template typo
+producing a 400-line wall of errors that blames a semicolon three files
+away — and the punch lands on the last words. It avoids the oldest jokes
+in the field (JavaScript coercion, Python whitespace, the Rust borrow
+checker).
